@@ -32,7 +32,7 @@ A small full-stack Java/Spring Boot application. Paste a public article URL, let
    ```
 
    Or use a dotenv runner/IDE run configuration to load the root `.env` file. Set `GEMINI_API_KEY` in that run configuration.
-3. Visit [http://localhost:8080]([http://localhost:8080](https://pagebrief-d8zv.onrender.com/)).
+3. Visit [https://pagebrief-d8zv.onrender.com/]([https://pagebrief-d8zv.onrender.com/]).
 
 The server and frontend run together; no separate Node frontend server is required. The JSON endpoint is `POST /api/summarize` with `{"url":"https://example.com/article"}`.
 
