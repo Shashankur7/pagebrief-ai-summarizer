@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef"><title>PageBrief — AI page summaries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark"><span></span><span></span><span></span></span>pagebrief<span class="brand-dot">.</span></a><div class="top-note"><span class="status-dot"></span> YOUR READING ASSISTANT</div></header>
+  <main>
+    <section class="hero"><div class="eyebrow"><span class="eyebrow-line"></span> LESS SCROLLING, MORE KNOWING</div>
+      <h1>Make the internet<br>make <em>sense.</em></h1><p class="intro">Drop in any article link. Get the ideas that matter, without the endless scroll.</p>
+      <form id="summary-form" class="url-form"><label class="sr-only" for="url">Webpage URL</label><span class="link-icon" aria-hidden="true">↗</span><input id="url" type="url" placeholder="Paste a webpage URL..." autocomplete="url" required><button id="submit" type="submit">Summarize <span aria-hidden="true">→</span></button></form>
+      <p class="privacy-note"><span aria-hidden="true">✳</span> Just the page content. No accounts, no clutter.</p>
+    </section>
+    <section id="result" class="result" aria-live="polite" hidden><div class="result-head"><div><div class="eyebrow result-label"><span class="eyebrow-line"></span> YOUR PAGE BRIEF</div><h2 id="result-title">Here's the gist.</h2></div><span id="source-host" class="source-host"></span></div><div id="summary" class="summary-card"></div><a id="source-link" class="source-link" target="_blank" rel="noreferrer">View original page <span>↗</span></a></section>
+    <div id="error" class="error" role="alert" hidden></div>
+    <div id="loading" class="loading" hidden><span class="spinner"></span><span>Reading the page and finding the good bits<span class="loading-dots">...</span></span></div>
+    <section class="how"><div class="eyebrow"><span class="eyebrow-line"></span> THE SHORT VERSION</div><div class="steps"><article><span class="step-num">01</span><h3>Find a page</h3><p>News, essays, explainers — anything with a link.</p></article><article><span class="step-num">02</span><h3>Drop it here</h3><p>We read the main text, so you can skip the noise.</p></article><article><span class="step-num">03</span><h3>Get the gist</h3><p>A clear, quick summary powered by Gemini AI.</p></article></div></section>
+  </main>
+  <footer><span>MADE FOR THE CURIOUS</span><span>PAGEBRIEF <span class="brand-dot">©</span> 2026</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
