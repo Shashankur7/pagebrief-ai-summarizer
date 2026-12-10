@@ -10,7 +10,7 @@ A small full-stack Java/Spring Boot application. Paste a public article URL, let
 
 ## Run locally
 
-1. Clone this repository and open the `page-summarizer` project folder in a terminal.
+1. Clone this repository and open the repository folder in a terminal (the folder containing `pom.xml`).
 2. Create a `.env` file in the project root (the same directory as `pom.xml`) and add:
 
    ```env
@@ -50,3 +50,4 @@ The included Render service uses the free plan where available; free instances m
 - This basic scraper reads server-delivered HTML; pages that require JavaScript rendering, block requests, or require login may not work.
 - Scraping is limited to public HTTP/HTTPS pages, does not follow redirects, and caps text sent to Gemini. Never paste private URLs or secrets.
 - Gemini API usage is subject to Google's current free-tier quotas and terms.
+
